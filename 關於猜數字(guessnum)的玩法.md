@@ -4,6 +4,7 @@ Discord Game Bot目前只提供「猜數字遊戲」(guessnum)。
 1. 首先，在任何有Allen Game Bot的文字頻道輸入指令：`ag!guessnum`(或`ag!gn`)
 2. 機器人會自動產生隨機的4位數，然後傳送一則如下的訊息：\
 ![image](https://user-images.githubusercontent.com/49893966/171177894-01b5d6ab-70e9-4ad9-a02a-71073adc11d0.png)
+> 如果想要自訂機器人所產生的位數，只需要在指令後方加上數字(1~8)即可。例如：`ag!gn 8`即會產生8位的隨機數字。
 3. 接著，只要在該頻道輸入你想要猜的4位數，機器人即會自行回傳結果，如下：\
 ![image](https://user-images.githubusercontent.com/49893966/171177975-69d7b7b3-4694-4abf-b336-4288e6a38582.png)
 4. 當你輸入的答案完全正確，機器人會回傳如下的訊息：\
